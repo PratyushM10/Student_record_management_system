@@ -1,0 +1,19 @@
+#include<stdio.h>
+#include<string.h>
+#include<stdlib.h>
+#include<unistd.h>
+#include <ctype.h>
+typedef struct student
+{
+int rollno;
+char name[50];
+float percentage;
+struct student *next;
+}sll;
+void stud_show(sll *);
+void stud_add(sll **);
+void stud_del(sll **);
+void delete_roll(sll **);
+//void delete_name(sll **);
+void stud_deleteall(sll **);
+void stud_sort(sll *);
