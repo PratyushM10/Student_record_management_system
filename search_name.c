@@ -1,23 +1,28 @@
     #include "student.h"
-    void delete_name(sll **ptr)
+    void search_name(sll *ptr)
     {
 
-    if(*ptr==0)
+    if(ptr==0)
     {
         printf("*******No records found*********\n");
         return;
     }
-    printf("enter name to delete\n");
+    int f=0;
+    //printf("enter name to delete\n");
     char dname[50];
     scanf(" %s",dname);
-    sll *del=*ptr;
-    while(del)
+    while(ptr)
     {
-        if(strcmp(del->name,dname)==0)
+        if(strcmp(ptr->name,dname)==0)
         {
-            if(del==*ptr)
-            {
-                *ptr=del->next;
-            }
+            printf("%d %s %.2f\n",ptr->rollno,ptr->name,ptr->percentage);
+            f=1;
         }
+
+        ptr=ptr->next;
     }
+    if(f==0)
+    {
+        printf("Record not found\n");
+    }
+}

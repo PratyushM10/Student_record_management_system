@@ -5,6 +5,9 @@ int main()
 {
 sll *headptr=0;
 char op;
+read_file(&headptr);
+
+
 // Menu operations for Student Record Management System
 while(1)
 {
@@ -29,9 +32,9 @@ case 'd': stud_del(&headptr); break;
 //case 'S': //stud_show(headptr);break;
 case 's': stud_show(headptr);break;
 //case 'M':
-case 'm':
+case 'm': 
 //case 'V':
-case 'v':
+case 'v': stud_save(headptr);break;
 //case 'E':
 case 'e':exit(0);
 //case 'T':
@@ -39,7 +42,7 @@ case 't': stud_sort(headptr); break;
 //case 'L':
 case 'l': stud_deleteall(&headptr);break;
 //case 'R':
-case 'r':
+case 'r': stud_reverse(&headptr); break;
 default: 
 printf("INVALID CHOICE\n");
 }

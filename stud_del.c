@@ -15,7 +15,7 @@ void stud_del(sll **ptr)
     switch(ch)
     {
         case 'r':delete_roll(ptr);break;
-        //case 'n':delete_name(ptr);break;
+        case 'n':delete_name(ptr);break;
         default:
         printf("INVALID CHOICE\n");
     

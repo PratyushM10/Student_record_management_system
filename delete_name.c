@@ -7,6 +7,7 @@ void delete_name(sll **ptr)
         printf("*******No records found*********\n");
         return;
     }
+    printf("Enter name to delete\n");
     search_name(*ptr);
     delete_roll(ptr);
 }
