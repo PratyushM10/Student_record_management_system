@@ -5,6 +5,7 @@ int main()
 {
 sll *headptr=0;
 char op;
+// Menu operations for Student Record Management System
 while(1)
 {
 printf("a/A : Add new record\n"
