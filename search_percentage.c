@@ -8,8 +8,8 @@
     }
     int f=0;
     //printf("enter percentage to delete\n");
-    int percent;
-    scanf(" %d",&percent);
+    float percent;
+    scanf(" %f",&percent);
     while(ptr)
     {
         if(ptr->percentage==percent)

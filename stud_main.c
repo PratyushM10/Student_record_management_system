@@ -38,7 +38,7 @@ case 'v': stud_save(headptr);break;
 //case 'E':
 case 'e':exit(0);
 //case 'T':
-case 't': stud_sort(headptr); break;
+//case 't': stud_sort(headptr); break;
 //case 'L':
 case 'l': stud_deleteall(&headptr);break;
 //case 'R':

@@ -1,11 +1,12 @@
 #include "student.h"
 void stud_save(sll *ptr)
 {
+    /*
     if(ptr==0)
     {
         printf("*******No records found*********\n");
         return;
-    }
+    }*/
     FILE *fp=fopen("student.dat","w");
     if(fp==0)
     {

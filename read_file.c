@@ -18,8 +18,11 @@ void read_file(sll **ptr)
             printf("Memory allocation failed\n");
             return;
         }
-        if(fscanf(fp,"%d %s %f",&new->rollno,new->name,&new->percentage)==EOF)
+        if(fscanf(fp,"%d %s %f",&new->rollno,new->name,&new->percentage)!=3)
+        {
+            free(new);
             break;
+        }
         new->next=0;
         if(*ptr==0)
         {

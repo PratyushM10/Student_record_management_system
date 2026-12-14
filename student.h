@@ -18,7 +18,7 @@ void delete_name(sll **);
 int search_name(sll *);
 int search_percentage(sll *);
 void stud_deleteall(sll **);
-void stud_sort(sll *);
+//void stud_sort(sll *);
 void stud_save(sll *);
 void read_file(sll **);
 void stud_reverse(sll **);
