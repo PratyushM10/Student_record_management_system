@@ -32,7 +32,7 @@ case 'd': stud_del(&headptr); break;
 //case 'S': //stud_show(headptr);break;
 case 's': stud_show(headptr);break;
 //case 'M':
-case 'm': 
+case 'm': stud_mod(headptr);break;
 //case 'V':
 case 'v': stud_save(headptr);break;
 //case 'E':

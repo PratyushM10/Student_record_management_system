@@ -1,11 +1,10 @@
     #include "student.h"
-    void search_name(sll *ptr)
+    int search_name(sll *ptr)
     {
 
     if(ptr==0)
     {
-        printf("*******No records found*********\n");
-        return;
+        return 0;
     }
     int f=0;
     //printf("enter name to delete\n");
@@ -25,4 +24,6 @@
     {
         printf("Record not found\n");
     }
-}
+    return f;
+    
+    }

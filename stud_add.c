@@ -1,4 +1,5 @@
 #include "student.h"
+int find_roll(sll *);
 void stud_add(sll **ptr)
 {
     sll *new;
@@ -23,19 +24,22 @@ void stud_add(sll **ptr)
         free(new);
         return;
     }
-    /*    return;
-    }
-    sll *temp=*ptr;
-    int rn=1;
-    while(temp)
+    int rn = find_roll(*ptr);
+    new->rollno = rn;
+    sll *temp = *ptr;
+    sll *prev = NULL;
+    while(temp && temp->rollno < rn)
     {
-        if(temp->rollno==rn)
-            rn++;
-         temp=temp->next;
-    }    
-                
-    r=rn;*/    
-    new->next=0;
+        prev = temp;
+        temp = temp->next;
+    }
+     new->next = temp;
+
+    if(prev == NULL)
+        *ptr = new;
+    else
+        prev->next = new;
+}/*
     if(*ptr==0)
     {
         *ptr=new;
@@ -54,4 +58,32 @@ void stud_add(sll **ptr)
         last->next=new;
     }
 
+}*/
+int find_roll(sll *ptr)
+{
+    int c, rn, found;
+    sll *temp;
+
+    c = countnode(ptr);
+
+    for(rn = 1; rn <= c + 1; rn++)
+    {
+        found = 0;
+        temp = ptr;
+
+        while(temp)
+        {
+            if(temp->rollno == rn)
+            {
+                found = 1;
+                break;
+            }
+            temp = temp->next;
+        }
+
+        if(found == 0)
+            return rn;
+    }
+
+    return c + 1;
 }

@@ -8,6 +8,8 @@ void delete_name(sll **ptr)
         return;
     }
     printf("Enter name to delete\n");
-    search_name(*ptr);
-    delete_roll(ptr);
+    if(search_name(*ptr))
+    {
+        delete_roll(ptr);
+    }
 }
