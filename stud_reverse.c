@@ -2,6 +2,11 @@
 
 void stud_reverse(sll **ptr)
 {
+    if (*ptr == NULL)
+    {
+        printf("*******No records found*********\n");
+        return;
+    }
     sll *prev = NULL;
     sll *current = *ptr;
     sll *next = NULL;
@@ -14,4 +19,5 @@ void stud_reverse(sll **ptr)
         current = next;
     }
     *ptr = prev;
+    printf("Records reversed successfully\n");
 }

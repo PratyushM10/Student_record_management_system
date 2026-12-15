@@ -13,6 +13,6 @@ void stud_deleteall(sll **ptr)
         free(del);
         del=*ptr;
     }
-    printf("All records deleted successfully\n");
+    
 
 }

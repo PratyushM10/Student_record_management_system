@@ -9,6 +9,11 @@
     int f=0;
     char dname[50];
     scanf(" %s",dname);
+    if(dname[0]=='\0')
+    {
+        printf("Invalid name\n");
+        return 0;
+    }
     while(ptr)
     {
         if(strcmp(ptr->name,dname)==0)

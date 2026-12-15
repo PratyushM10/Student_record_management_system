@@ -28,7 +28,14 @@ case 'm': stud_mod(headptr);break;
 case 'v': stud_save(headptr);break;
 case 'e': stud_exit(&headptr);break;
 case 't': stud_sort(&headptr); break;
-case 'l': stud_deleteall(&headptr);break;
+case 'l': if (headptr == NULL)
+        printf("No records found\n");
+    else
+    {
+        stud_deleteall(&headptr);
+        printf("All records deleted successfully\n");
+    } 
+	break;
 case 'r': stud_reverse(&headptr); break;
 default: printf("INVALID CHOICE\n");
 }

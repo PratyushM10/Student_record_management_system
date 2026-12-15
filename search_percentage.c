@@ -9,6 +9,11 @@
     int f=0;
     float percent;
     scanf(" %f",&percent);
+    if(percent<0 || percent>100)
+    {
+        printf("Invalid percentage\n");
+        return 0;
+    }
     while(ptr)
     {
         if(ptr->percentage==percent)
