@@ -1,4 +1,5 @@
-a.out
+exe
 student
-student.dat
 *.o
+a.out
+student.dat
