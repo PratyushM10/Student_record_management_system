@@ -1,7 +1,6 @@
 #include "student.h"
 void stud_del(sll **ptr)
 {
-    //sll *del;
     if(*ptr==0)
     {
         printf("*******No records found*********\n");

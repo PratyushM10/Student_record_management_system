@@ -7,7 +7,6 @@
         return 0;
     }
     int f=0;
-    //printf("enter percentage to delete\n");
     float percent;
     scanf(" %f",&percent);
     while(ptr)

@@ -26,12 +26,11 @@ case 'd': stud_del(&headptr); break;
 case 's': stud_show(headptr);break;
 case 'm': stud_mod(headptr);break;
 case 'v': stud_save(headptr);break;
-case 'e': exit(0);
+case 'e': stud_exit(&headptr);break;
 case 't': stud_sort(&headptr); break;
 case 'l': stud_deleteall(&headptr);break;
 case 'r': stud_reverse(&headptr); break;
 default: printf("INVALID CHOICE\n");
-		 return ;
 }
 }
 }

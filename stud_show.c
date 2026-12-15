@@ -2,7 +2,7 @@
 void stud_show(sll *ptr)
 {
     if(ptr==0)
-    {  // printf("********************************\n");
+    {  
         printf("*******No records found*********\n");
         return;
     }

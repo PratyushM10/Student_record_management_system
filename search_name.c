@@ -7,7 +7,6 @@
         return 0;
     }
     int f=0;
-    //printf("enter name to delete\n");
     char dname[50];
     scanf(" %s",dname);
     while(ptr)

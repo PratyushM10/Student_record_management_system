@@ -2,12 +2,9 @@
 void read_file(sll **ptr)
 {
     sll *new;
-    //new=(sll *)malloc(sizeof(sll));
-   
     FILE *fp=fopen("student.dat","r");
     if(fp==0)
     {
-       // printf("file not found\n");
         return;
     }
     while(1)
@@ -36,13 +33,7 @@ void read_file(sll **ptr)
             while(last->next)
             last=last->next;
             last->next=new;
-        }/*
-        new=(sll *)malloc(sizeof(sll));
-        if(new==0)
-        {
-            printf("Memory allocation failed\n");
-            return;
-        }*/
+        }
     }
     fclose(fp);
 }

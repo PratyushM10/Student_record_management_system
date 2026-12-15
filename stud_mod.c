@@ -11,7 +11,6 @@ printf("Enter which record to search for modification\n"
 "N/n : Search by name\n"
 "P/p : Search by percentage\n");
 char ch;
-int r;
 scanf(" %c",&ch);
 ch=tolower(ch);
 switch(ch)

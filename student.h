@@ -27,3 +27,4 @@ void stud_mod(sll *);
 void modify_roll(sll *);
 void sort_name(sll **);
 void sort_percentage(sll **);
+void stud_exit(sll **);

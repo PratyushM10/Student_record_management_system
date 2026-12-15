@@ -2,7 +2,7 @@
 
 void stud_sort(sll **ptr)
 {
-    if(ptr==0)
+    if(*ptr==0)
     {
         printf("*******No records found*********\n");
         return;

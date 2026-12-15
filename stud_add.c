@@ -3,7 +3,6 @@ int find_roll(sll *);
 void stud_add(sll **ptr)
 {
     sll *new;
-    int r=1;
     new=(sll *)malloc(sizeof(sll));
     if(new==0)
     {
@@ -39,26 +38,7 @@ void stud_add(sll **ptr)
         *ptr = new;
     else
         prev->next = new;
-}/*
-    if(*ptr==0)
-    {
-        *ptr=new;
-        new->rollno=r;
-        //r++;
-    }
-    else
-    {
-        sll *last;
-        last=*ptr;
-        while(last->next)
-        last=last->next;
-        r=last->rollno;
-        //r++;
-        new->rollno=++r;
-        last->next=new;
-    }
-
-}*/
+}
 int find_roll(sll *ptr)
 {
     int c, rn, found;
