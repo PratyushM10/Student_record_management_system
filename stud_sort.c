@@ -1,6 +1,6 @@
 #include "student.h"
 
-void stud_sort(sll *ptr)
+void stud_sort(sll **ptr)
 {
     if(ptr==0)
     {
@@ -16,12 +16,12 @@ void stud_sort(sll *ptr)
     {
         case 'n':
         {
-            //sort_name(ptr);
+            sort_name(ptr);
             break;
         }
         case 'p':
         {
-            //sort_percentage(ptr);
+            sort_percentage(ptr);
             break;
         }
         default:

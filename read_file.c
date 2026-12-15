@@ -15,6 +15,7 @@ void read_file(sll **ptr)
         new=malloc(sizeof(sll));
          if(new==0)
         {
+            fclose(fp);
             printf("Memory allocation failed\n");
             return;
         }

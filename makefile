@@ -1,6 +1,6 @@
 
-student: stud_main.o stud_show.o stud_add.o stud_del.o delete_roll.o stud_deleteall.o stud_sort.o delete_name.o search_name.o stud_save.o read_file.o stud_reverse.o countnode.o stud_mod.o search_percentage.o modify_roll.o
-	gcc -o student stud_main.o stud_show.o stud_add.o stud_del.o delete_roll.o stud_deleteall.o stud_sort.o delete_name.o search_name.o stud_save.o read_file.o stud_reverse.o countnode.o stud_mod.o search_percentage.o modify_roll.o
+student: stud_main.o stud_show.o stud_add.o stud_del.o delete_roll.o stud_deleteall.o stud_sort.o delete_name.o search_name.o stud_save.o read_file.o stud_reverse.o countnode.o stud_mod.o search_percentage.o modify_roll.o sort_name.o sort_percentage.o
+	gcc -o student stud_main.o stud_show.o stud_add.o stud_del.o delete_roll.o stud_deleteall.o stud_sort.o delete_name.o search_name.o stud_save.o read_file.o stud_reverse.o countnode.o stud_mod.o search_percentage.o modify_roll.o sort_name.o sort_percentage.o
 
 stud_main.o: stud_main.c
 	gcc -c stud_main.c
@@ -45,6 +45,10 @@ search_percentage.o: search_percentage.c
 	gcc -c search_percentage.c
 modify_roll.o: modify_roll.c
 	gcc -c modify_roll.c
+sort_name.o: sort_name.c
+	gcc -c sort_name.c
+sort_percentage.o: sort_percentage.c
+	gcc -c sort_percentage.c
 
 
 clean:

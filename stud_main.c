@@ -1,13 +1,9 @@
-//#include<stdio.h>
-//#include<stdlib.h>
 #include "student.h"
 int main()
 {
 sll *headptr=0;
 char op;
 read_file(&headptr);
-
-
 // Menu operations for Student Record Management System
 while(1)
 {
@@ -25,26 +21,17 @@ scanf(" %c",&op);
 op=tolower(op);
 switch(op)
 {
-//case 'A':
 case 'a': stud_add(&headptr);break;
-//case 'D':
 case 'd': stud_del(&headptr); break;
-//case 'S': //stud_show(headptr);break;
 case 's': stud_show(headptr);break;
-//case 'M':
 case 'm': stud_mod(headptr);break;
-//case 'V':
 case 'v': stud_save(headptr);break;
-//case 'E':
-case 'e':exit(0);
-//case 'T':
-//case 't': stud_sort(headptr); break;
-//case 'L':
+case 'e': exit(0);
+case 't': stud_sort(&headptr); break;
 case 'l': stud_deleteall(&headptr);break;
-//case 'R':
 case 'r': stud_reverse(&headptr); break;
-default: 
-printf("INVALID CHOICE\n");
+default: printf("INVALID CHOICE\n");
+		 return ;
 }
 }
 }
